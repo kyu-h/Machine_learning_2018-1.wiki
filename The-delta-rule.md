@@ -17,3 +17,19 @@ X (p, i, n)는 노드 n에 입력되는 p의 i 번째 요소이며, alpha는 학
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Downward_slope.JPG)
 
 Delta rule은 항상 가중치를 변경하며, 출력 값에 기반을 둔다. 마지막으로 해당 프로그램이 숨겨진 node로 어떻게 연결되는지는 분명하지 않다. 
+
+Back-propagation
+Back-propagation은 숨은 node가 있는 신경망으로 확장 분석하는 알고리즘으로 다음 예를 통해 알아보겠다.
+
+![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Back-propagation_ex.JPG)
+
+제일 왼쪽에 있는 여학생이 남학생에게 A라는 단어를 전달하였고, 해당 단어를 제일 오른쪽에 있는 여학생에게 전달해달라고 하였다.
+그러나 남학생이 오른쪽 여학생에게 A가 아닌 B라는 단어를 전달하였고, 최종적으로 왼쪽 여학생이 오른쪽 여학생에게 잘 받았는지 확인한 결과 제대로 전달이 되지 않았음을 알 수 있었다. 
+이를 해결하고자 중간 전달 단계에서 얼마만큼의 오류를 전달하였는지 결정하는 알고리즘이 필요했고, 해당 알고리즘의 structure는 아래와 같다.
+
+![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Back-propagation_neural_network.JPG)
+
+
+
+
+
