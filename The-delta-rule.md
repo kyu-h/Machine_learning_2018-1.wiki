@@ -6,4 +6,4 @@ Delta rule은 gradient descent(기울기 하강)를 기반으로 하며, 이 어
 
 사람들은 평평하게 걷는 것을 원하기 때문에 가파른 부분을 최소화 할 수 있는 근거를 찾아야한다. 마찬가지로 체중 수정에서 신경망은 오류를 최소화 하여 체중 분배를 할 수 있다.
 
-![](C:\Users\ICE\Dropbox\#대학원수업\2018-1_기계학습과응용\2week\1.jpg)
+![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/finding_the_average_error.JPG)
