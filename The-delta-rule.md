@@ -63,13 +63,13 @@ Second part : 입력 노드와 출력 노드 사이의 가중치 변경, i와 n�
 여기서 j는 n으로부터 입력을 수신하는 모든 출력 노드에 대해 변한다. 또한, back-propagation 알고리즘의 기본 개요는 이와 같이 실행된다. 최초의 Wi는 작은 random values 다.<br>
 
 Steps to follow until error is suitably small <br>
-1 단계 : 학습 벡터를 입력하십시오.<br>
-2 단계 : 숨겨진 노드가 출력을 계산합니다.<br>
-3 단계 : 출력 노드는 2 단계를 기준으로 출력을 계산합니다.<br>
-4 단계 : 3 단계의 결과와 목표 간의 차이점을 계산합니다.<br>
-5 단계 : 4 단계의 결과를 사용하여 교육 규칙의 첫 번째 부분을 적용합니다.<br>
-6 단계 : 각 숨겨진 노드에 대해 n, d (n)을 계산합니다.<br>
-7 단계 : 6 단계의 결과를 사용하여 교육 규칙의 두 번째 부분을 적용합니다.<br><br>
+1 단계 : Input training vector. <br>
+2 단계 : Hidden nodes calculate their outputs.<br>
+3 단계 : Output nodes calculate their outputs on the basis of Step2.<br>
+4 단계 : Calculate the differences between the results of Step 3 and targets.<br>
+5 단계 : Apply the first part of the training rule using the results of Step 4.<br>
+6 단계 : For each hidden node, n, calculate d(n).<br>
+7 단계 : Apply the second part of the training rule using the results of Step 6.<br><br>
 
 1 ~ 3 단계는 종종 순방향 전달이라고하며 4 ~ 7 단계는 종종 역방향 통과라고합니다. 따라서 이를 back-propagation라 칭함.
 
