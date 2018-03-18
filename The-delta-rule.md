@@ -51,16 +51,16 @@ Back-propagation 또한 gradient descent 개념에 의존하기 때문에, 가�
 (2) 그 출력 노드 자체가 그물의 전체적인 오류에 얼마나 영향을 미치는지. 한편으로 출력 노드에 영향을 미칠수록 n이 그물의 전반적인 오차에 영향을 미친다. 반면, 출력 노드가 전체 에러에 덜 영향을 준다면, n의 영향은 그에 따라 감소한다. <br>
 
 W (n, j)는 n이 j에 미치는 영향, d (j) * W (n, j)는이 두 가지 영향의 조합이다. 그러나 n은 거의 항상 하나의 출력 노드에 영향을 미치며 모든 출력 노드에 영향을 줄 수 있다. 그래서, d (n)은 다음과 같다.<br>
-<br><br>
-Â SUM (d (j) * W (n, j)) <br><br>
+<br>
+Â SUM (d (j) * W (n, j)) <br>
 모든 j에 대해 여기서 j는 n에서 입력을받는 출력 노드입니다.이것을 합치면 훈련 규칙이 생긴다. <br>
 First part : 숨겨진 노드와 출력 노드 사이의 가중치 변화, n과 j는 다음과 같다.<br>
 Â alpha * s'(a(p,n))*(t(p,n) - y(p,n)) * X(p,n,j)
-<br><br>
+<br>
 Second part : 입력 노드와 출력 노드 사이의 가중치 변경, i와 n은 다음과 같다.<br>
 Â alpha * s'(a(p,n)) * sum(d(j) * W(n,j)) * X(p,i,n)
-<br><br>
-여기서 j는 n으로부터 입력을 수신하는 모든 출력 노드에 대해 변한다. 또한, back-propagation 알고리즘의 기본 개요는 이와 같이 실행된다. 최초의 Wi는 작은 random values 다.<br><br>
+<br>
+여기서 j는 n으로부터 입력을 수신하는 모든 출력 노드에 대해 변한다. 또한, back-propagation 알고리즘의 기본 개요는 이와 같이 실행된다. 최초의 Wi는 작은 random values 다.<br>
 
 Steps to follow until error is suitably small <br>
 1 단계 : 학습 벡터를 입력하십시오.<br>
