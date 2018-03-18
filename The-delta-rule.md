@@ -7,7 +7,7 @@ Delta rule은 gradient descent(기울기 하강)를 기반으로 하며, 이 어
 사람들은 평평하게 걷는 것을 원하기 때문에 가파른 부분을 최소화 할 수 있는 근거를 찾아야한다. 마찬가지로 체중 수정에서 신경망은 오류를 최소화 하여 체중 분배를 할 수 있다.
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/finding_the_average_error.JPG)
-
+<hr>
 Delta rule은 오류 정의에 따라 정의된다. 오류는 모든 벡터의 측면에서 설명되기 때문에 delta rule은 특정 가중치와 특정 벡터 집합을 취하는 알고맂므이며 경로상의 신경망을 최소 오류로 가져오는 체중 변화를 발생시킨다.
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/formula_01.JPG)
@@ -28,7 +28,7 @@ Back-propagation은 숨은 node가 있는 신경망으로 확장 분석하는 �
 이를 해결하고자 중간 전달 단계에서 얼마만큼의 오류를 전달하였는지 결정하는 알고리즘이 필요했고, 해당 알고리즘의 structure는 아래와 같다.
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Back-propagation_neural_network.JPG)
-
+<hr>
 Back-propagation 또한 gradient descent 개념에 의존하기 때문에, 가중치 변경 만이 t(p, n)와 y(p, n)의 차이에 관련된다. 
 일반적으로 Wi의 변경은 다음과 같다.
 
