@@ -18,7 +18,7 @@ X (p, i, n)는 노드 n에 입력되는 p의 i 번째 요소이며, alpha는 학
 
 Delta rule은 항상 가중치를 변경하며, 출력 값에 기반을 둔다. 마지막으로 해당 프로그램이 숨겨진 node로 어떻게 연결되는지는 분명하지 않다. 
 <hr>
-Back-propagation<br>
+<h3>Back-propagation</h3><br>
 Back-propagation은 숨은 node가 있는 신경망으로 확장 분석하는 알고리즘으로 다음 예를 통해 알아보겠다.
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Back-propagation_ex.JPG)
