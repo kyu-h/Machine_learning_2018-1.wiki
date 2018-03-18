@@ -9,10 +9,9 @@ Delta rule은 gradient descent(기울기 하강)를 기반으로 하며, 이 어
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/finding_the_average_error.JPG)
 
-Delta rule은 오류 정의에 따라 정의된다. 오류는 모든 벡터의 측면에서 설명되기 때문에 delta rule은 특정 가중치와 특정 벡터 집합을 취하는 알고리즘이며 <i>경로상의 신경망을 최소 오류로 가져오는 체중 변화를 발생시킨다.</i>
-<hr><br>
-
-![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/formula_01.JPG)
+Delta rule은 오류 정의에 따라 정의된다. 오류는 모든 벡터의 측면에서 설명되기 때문에 delta rule은 특정 가중치와 특정 벡터 집합을 취하는 알고리즘이며 <i>경로상의 신경망을 최소 오류로 가져오는 체중 변화를 발생시킨다.</i><br>
+any Wi = Â alpha * s'(a(p,n)) * (t(p,n) - y(p,n)) * X(p,i,n)
+<br>
 
 X (p, i, n)는 노드 n에 입력되는 p의 i 번째 요소이며, alpha는 학습률이다.<br>
  s '(a (p, n))는 n 번째 노드의 활성화에 대한 스쿼시 함수의 변화율 (미분)이다. <br>
