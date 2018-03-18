@@ -7,9 +7,9 @@ Delta rule은 gradient descent(기울기 하강)를 기반으로 하며, 이 어
 사람들은 평평하게 걷는 것을 원하기 때문에 가파른 부분을 최소화 할 수 있는 근거를 찾아야한다. 마찬가지로 체중 수정에서 신경망은 오류를 최소화 하여 체중 분배를 할 수 있다.
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/finding_the_average_error.JPG)
-<hr>
-Delta rule은 오류 정의에 따라 정의된다. 오류는 모든 벡터의 측면에서 설명되기 때문에 delta rule은 특정 가중치와 특정 벡터 집합을 취하는 알고리즘이며 <i>경로상의 신경망을 최소 오류로 가져오는 체중 변화를 발생시킨다.</i>
 
+Delta rule은 오류 정의에 따라 정의된다. 오류는 모든 벡터의 측면에서 설명되기 때문에 delta rule은 특정 가중치와 특정 벡터 집합을 취하는 알고리즘이며 <i>경로상의 신경망을 최소 오류로 가져오는 체중 변화를 발생시킨다.</i>
+<hr>
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/formula_01.JPG)
 
 X (p, i, n)는 노드 n에 입력되는 p의 i 번째 요소이며, alpha는 학습률이다. 마지막으로, s '(a (p, n))는 n 번째 노드의 활성화에 대한 스쿼시 함수의 변화율 (미분)이다. 이것은 델타 규칙이며 알파가 충분히 작 으면 가중치 벡터가 오류를 최소화하는 벡터에 접근 함을 보여준다. 가중치 수정을위한 델타 규칙 기반 알고리즘은 다음과 같다.
