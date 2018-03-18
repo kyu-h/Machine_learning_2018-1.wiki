@@ -42,9 +42,9 @@ Back-propagation은 숨은 node가 있는 신경망으로 확장 분석하는 �
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Back-propagation_neural_network.JPG)
 <hr>
 Back-propagation 또한 gradient descent 개념에 의존하기 때문에, 가중치 변경 만이 t(p, n)와 y(p, n)의 차이에 관련된다. 
-일반적으로 Wi의 변경은 다음과 같다.
+일반적으로 Wi의 변경은 다음과 같다. <br><br>
 
-![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/formula_02.JPG)
+Wi = Â alpha * s'(a(p,n)) * d(n) * X(p,i,n)
 
 <br>
 (1) 숨겨진 노드 n에 대한 d(n)은 주어진 출력 노드에 얼마나 많은 n이 영향을 주는지<br>
