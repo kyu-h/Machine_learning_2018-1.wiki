@@ -48,7 +48,7 @@ Second part : 입력 노드와 출력 노드 사이의 가중치 변경, i와 n�
 (p, n, j) * X (p, i, n)
 여기서 j는 n으로부터 입력을 수신하는 모든 출력 노드에 대해 변한다. 또한, back-propagation 알고리즘의 기본 개요는 이와 같이 실행된다.
 
-Steps to follow until error is suitably small
+Steps to follow until error is suitably small <br>
 1 단계 : 학습 벡터를 입력하십시오.
 2 단계 : 숨겨진 노드가 출력을 계산합니다.
 3 단계 : 출력 노드는 2 단계를 기준으로 출력을 계산합니다.
