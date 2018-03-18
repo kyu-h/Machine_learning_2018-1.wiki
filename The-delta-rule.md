@@ -73,6 +73,8 @@ Steps to follow until error is suitably small <br>
 
 1 ~ 3 단계는 종종 순방향 전달이라고하며 4 ~ 7 단계는 종종 역방향 통과라고합니다. 따라서 이를 back-propagation라 칭함.
 
+<h3>Back-propagation algorithm을 사용하면 소스 코드 샘플 언어를 식별할 수 있다.</h3>
+
 <hr>
 
 
