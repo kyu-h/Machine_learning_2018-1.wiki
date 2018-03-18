@@ -19,12 +19,12 @@ X (p, i, n)는 노드 n에 입력되는 p의 i 번째 요소이며, alpha는 학
 Delta rule은 항상 가중치를 변경하며, 출력 값에 기반을 둔다. 마지막으로 해당 프로그램이 숨겨진 node로 어떻게 연결되는지는 분명하지 않다. 
 <hr>
 <h3>Back-propagation</h3>Backpropagation 은 요약하면, Delta Rule을 Multi Layer Perceptron 즉, 여러 계층을 가진 Neural Network 에 적용하기위해 고안된 알고리즘이다. (improved delta rule이라고 함)
-<br>
+<br><br>
 간단히 설명하면, 앞쪽 레이어에서부터 각층의 Output 들을 계산해나가다가, 맨 마지막 레이어에 도달하면 Target 패턴과 비교하여 Error를 구하고, 이를 거꾸로 내려오면서 각 노드마다의 Partial Error를 계산한다. 이 부분 에러를 인풋만큼 곱해서 차곡차곡 역순으로 Error를 학습하는 것이다.(Feed forward 하듯 역방향으로 Partial error를 Feed backward)
-<br>
+<br><br>
 핵심 : 각 노드에 대한 partial error를 feed backward 한다.
 
-<br>
+<br><br>
 Back-propagation은 숨은 node가 있는 신경망으로 확장 분석하는 알고리즘으로 다음 예를 통해 알아보겠다.
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Back-propagation_ex.JPG)
