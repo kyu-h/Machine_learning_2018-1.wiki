@@ -77,4 +77,7 @@ Steps to follow until error is suitably small <br>
 
 <hr>
 
+<h2>Reference</h2>
+1. Blais, Andrew, and David Mertz. "An Introduction to Neural Networks–Pattern Learning with Back Propagation Algorithm." Gnosis Software, Inc (2001).
+
 
