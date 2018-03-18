@@ -16,7 +16,9 @@ X (p, i, n)는 노드 n에 입력되는 p의 i 번째 요소이며, alpha는 학
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Downward_slope.JPG)
 
-Delta rule은 항상 가중치를 변경하며, 출력 값에 기반을 둔다. 마지막으로 해당 프로그램이 숨겨진 node로 어떻게 연결되는지는 분명하지 않다. 
+Delta rule은 항상 가중치를 변경하며, 출력 값에 기반을 둔다. 마지막으로 해당 프로그램이 숨겨진 node로 어떻게 연결되는지는 분명하지 않다. <br>
+
+<h4>Delta rule의 사용 목적은 어떤 신경세포의 활성이 다른 신경세포가 잘못 된 출력을 내는데 공헌을 했다면, 두 신경세포 간의 연결 가중치를 그것에 비례하여 조절해주는 역할이다.</h4><br>
 <hr>
 <h3>Back-propagation</h3>Backpropagation 은 요약하면, Delta Rule을 Multi Layer Perceptron 즉, 여러 계층을 가진 Neural Network 에 적용하기위해 고안된 알고리즘이다. (improved delta rule이라고 함)
 <br><br>
