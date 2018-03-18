@@ -14,7 +14,8 @@ Delta rule은 오류 정의에 따라 정의된다. 오류는 모든 벡터의 �
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/formula_01.JPG)
 
 X (p, i, n)는 노드 n에 입력되는 p의 i 번째 요소이며, alpha는 학습률이다.<br>
- s '(a (p, n))는 n 번째 노드의 활성화에 대한 스쿼시 함수의 변화율 (미분)이다. 이것은 델타 규칙이며 알파가 충분히 작 으면 가중치 벡터가 오류를 최소화하는 벡터에 접근 함을 보여준다. 가중치 수정을위한 델타 규칙 기반 알고리즘은 다음과 같다.
+ s '(a (p, n))는 n 번째 노드의 활성화에 대한 스쿼시 함수의 변화율 (미분)이다. <br>
+이것은 델타 규칙이며 알파가 충분히 작 으면 가중치 벡터가 오류를 최소화하는 벡터에 접근 함을 보여준다. 가중치 수정을위한 델타 규칙 기반 알고리즘은 다음과 같다.
 
 ![](https://github.com/kyu-h/Machine_learning_2018-1/blob/master/images/Downward_slope.JPG)
 
