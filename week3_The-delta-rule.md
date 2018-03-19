@@ -55,10 +55,10 @@ W (n, j)는 n이 j에 미치는 영향, d (j) * W (n, j)는이 두 가지 영향
 Â SUM (d (j) * W (n, j)) <br><br>
 모든 j에 대해 여기서 j는 n에서 입력을받는 출력 노드입니다.이것을 합치면 훈련 규칙이 생긴다. <br>
 First part : 숨겨진 노드와 출력 노드 사이의 가중치 변화, n과 j는 다음과 같다.<br>
-<br>Â alpha * s'(a(p,n))*(t(p,n) - y(p,n)) * X(p,n,j)<br>
+<br> Wi = Â alpha * s'(a(p,n))*(t(p,n) - y(p,n)) * X(p,n,j)<br>
 <br>
 Second part : 입력 노드와 출력 노드 사이의 가중치 변경, i와 n은 다음과 같다.<br>
-<br>Â alpha * s'(a(p,n)) * sum(d(j) * W(n,j)) * X(p,i,n)<br>
+<br> Wi = Â alpha * s'(a(p,n)) * sum(d(j) * W(n,j)) * X(p,i,n)<br>
 <br>
 여기서 j는 n으로부터 입력을 수신하는 모든 출력 노드에 대해 변한다. 또한, back-propagation 알고리즘의 기본 개요는 이와 같이 실행된다. 최초의 Wi는 작은 random values 다.<br>
 
